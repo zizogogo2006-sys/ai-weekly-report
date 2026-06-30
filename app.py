@@ -45,6 +45,7 @@ def generate():
     if row and (time.time() - row[1]) < cache_exp:
         final_report = row[0]
         report_filename = f"static/{asset}_weekly_report.html"
+        os.makedirs('static', exist_ok=True)
         with open(report_filename, 'w', encoding='utf-8') as f:
             f.write(final_report)
         conn.close()
@@ -79,6 +80,7 @@ def generate():
     conn.close()
     
     report_filename = f"static/{asset}_weekly_report.html"
+    os.makedirs('static', exist_ok=True)
     with open(report_filename, 'w', encoding='utf-8') as f:
         f.write(final_report)
         
