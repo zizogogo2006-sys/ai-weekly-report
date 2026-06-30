@@ -1,0 +1,19 @@
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment Variables
+.env
+
+# Local Database Cache
+reports.db
+
+# Generated Static Reports
+static/*_weekly_report.html
+
+# IDEs and OS
+.vscode/
+.idea/
+.DS_Store

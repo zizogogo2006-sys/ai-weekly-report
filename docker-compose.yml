@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  open-report:
+    build: .
+    ports:
+      - "5000:5000"
+    volumes:
+      - .:/app
+    environment:
+      - FLASK_ENV=development
+    env_file:
+      - .env
